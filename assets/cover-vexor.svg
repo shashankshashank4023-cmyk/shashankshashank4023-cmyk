@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-label="Vexor AI — Monochrome PR Security &amp; Architecture Reviewer">
+  <defs>
+    <linearGradient id="vx-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090c10"/>
+      <stop offset="100%" stop-color="#11161d"/>
+    </linearGradient>
+    <pattern id="vx-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#30363d" stroke-opacity="0.28" stroke-width="0.8"/>
+    </pattern>
+  </defs>
+
+  <rect width="640" height="360" rx="10" fill="url(#vx-bg)"/>
+  <rect width="640" height="360" rx="10" fill="url(#vx-grid)"/>
+  <rect x="0.75" y="0.75" width="638.5" height="358.5" rx="9.25" fill="none" stroke="#30363d" stroke-width="1.5"/>
+
+  <!-- Top window bar -->
+  <rect x="34" y="28" width="572" height="266" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1.2"/>
+  <rect x="34" y="28" width="572" height="34" rx="8" fill="#161b22"/>
+  <rect x="34" y="54" width="572" height="8" fill="#161b22"/>
+  <line x1="34" y1="62" x2="606" y2="62" stroke="#30363d" stroke-width="1"/>
+  <circle cx="52" cy="45" r="4" fill="#30363d"/>
+  <circle cx="66" cy="45" r="4" fill="#30363d"/>
+  <circle cx="80" cy="45" r="4" fill="#30363d"/>
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5">
+    <text x="98" y="49" fill="#8b949e">vexor-ai / pr-review-workbench</text>
+    <circle cx="520" cy="45" r="3.5" fill="#3fb950"/>
+    <text x="530" y="49" fill="#3fb950">SSE LIVE</text>
+  </g>
+
+  <!-- Left diff pane -->
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5">
+    <text x="52" y="88" fill="#6e7681">PaymentController.java</text>
+    <rect x="48" y="98" width="330" height="20" fill="#161b22"/>
+    <text x="56" y="112" fill="#8b949e"> 41  public Receipt charge(Order req) {</text>
+
+    <rect x="48" y="120" width="330" height="22" fill="#f85149" fill-opacity="0.16"/>
+    <rect x="48" y="120" width="3" height="22" fill="#f85149"/>
+    <text x="56" y="135" fill="#ffa198">-42    var row = jdbc.query(SQL + req.id);</text>
+
+    <rect x="48" y="144" width="330" height="22" fill="#3fb950" fill-opacity="0.15"/>
+    <rect x="48" y="144" width="3" height="22" fill="#3fb950"/>
+    <text x="56" y="159" fill="#7ee787">+42    var row = repo.findForUpdate(req.id);</text>
+
+    <rect x="48" y="168" width="330" height="20" fill="#161b22"/>
+    <text x="56" y="182" fill="#8b949e"> 43    verifyHmac(req.sig, req.body);</text>
+
+    <rect x="48" y="190" width="330" height="20" fill="#0d1117"/>
+    <text x="56" y="204" fill="#6e7681"> 44    outbox.enqueue(event);</text>
+
+    <!-- Bottom patch simulator strip -->
+    <rect x="48" y="226" width="330" height="50" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <text x="62" y="247" fill="#e6edf3" font-weight="600">$ git apply --check vexor-fix.patch</text>
+    <text x="62" y="264" fill="#3fb950">✓ clean apply · 0 conflicts · tests ready</text>
+  </g>
+
+  <!-- Right critic pipeline pane -->
+  <line x1="392" y1="62" x2="392" y2="294" stroke="#21262d" stroke-width="1"/>
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10">
+    <text x="408" y="88" fill="#6e7681" letter-spacing="0.6">PIPELINE TIERS</text>
+
+    <rect x="408" y="100" width="180" height="44" rx="5" fill="#161b22" stroke="#3fb950" stroke-opacity="0.65"/>
+    <text x="420" y="119" fill="#3fb950" font-weight="600">TIER 0 · STATIC</text>
+    <text x="420" y="135" fill="#8b949e">SQLi &amp; Lock rule hit</text>
+
+    <rect x="408" y="156" width="180" height="44" rx="5" fill="#161b22" stroke="#388bfd" stroke-opacity="0.65"/>
+    <text x="420" y="175" fill="#58a6ff" font-weight="600">TIER 1 · pgvector RAG</text>
+    <text x="420" y="191" fill="#8b949e">3 repo precedents cited</text>
+
+    <rect x="408" y="212" width="180" height="44" rx="5" fill="#161b22" stroke="#a371f7" stroke-opacity="0.65"/>
+    <text x="420" y="231" fill="#d2a8ff" font-weight="600">TIER 2 · CRITIC LOOP</text>
+    <text x="420" y="247" fill="#8b949e">Verified patch emitted</text>
+
+    <text x="408" y="276" fill="#6e7681">Java 21 · Outbox · Redis</text>
+  </g>
+
+  <!-- Subtle corner watermark -->
+  <text x="34" y="330" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="600">Vexor AI</text>
+  <text x="606" y="330" fill="#6e7681" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" text-anchor="end">AUTONOMOUS PR REVIEW PLATFORM</text>
+</svg>
