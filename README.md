@@ -5,32 +5,120 @@
 </picture>
 
 <p align="center">
-  <a href="#systems"><code>systems</code></a> ·
+  <a href="#visual-showcase"><code>showcase</code></a> ·
+  <a href="#architecture"><code>architecture</code></a> ·
+  <a href="#role-fit"><code>role-fit</code></a> ·
   <a href="#telemetry"><code>telemetry</code></a> ·
   <a href="#activity"><code>activity</code></a> ·
-  <a href="#stances"><code>stances</code></a> ·
-  <a href="#stack"><code>stack</code></a> ·
   <a href="https://www.linkedin.com/in/shashank-gowda-37241927b"><code>linkedin</code></a> ·
   <a href="https://x.com/Shashanknj"><code>x</code></a> ·
   <a href="mailto:shashankshashank4023@gmail.com"><code>email</code></a>
 </p>
 
-### SYNOPSIS
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/recruiter-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/recruiter-light.svg" />
+  <img alt="Recruiter 6-second hiring brief for Shashank Gowda" src="./assets/recruiter-dark.svg" width="100%" />
+</picture>
 
-I build backend services, distributed state pipelines, and grounded AI systems — mostly in **Java 21**, **Spring Boot**, **PostgreSQL**, **Redis**, and **Python**. Every repository below is public, deployed where applicable, and engineered around explicit failure modes instead of demo happy paths.
+<br />
+
+### VISUAL SHOWCASE
+
+<sub>Six public systems — pairing live product deployments, real desktop/WebGL screenshots, and architectural case studies. Click any visual to inspect.</sub>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://vexor-ui.vercel.app/">
+        <img src="./assets/cover-vexor.svg" alt="Vexor AI — Autonomous PR Security & Architecture Reviewer" width="100%" />
+      </a>
+      <br />
+      <strong><a href="https://github.com/shashankshashank4023-cmyk/vexor-ai">vexor-ai</a></strong> — <em>Autonomous PR Security Reviewer</em><br />
+      <sub>HMAC webhooks · Redis Lua rate limits · pgvector RAG · Spring AI critic loop · Java 21 Virtual Threads · SSE + <code>git apply</code> simulator.</sub><br />
+      <sub><a href="https://vexor-ui.vercel.app/">Live UI</a> · <a href="https://vexor-ai-production.up.railway.app/">API</a> · <a href="https://github.com/shashankshashank4023-cmyk/vexor-ai">Source</a> · <a href="https://github.com/shashankshashank4023-cmyk/vexor-ai/actions">CI ✓</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/shashankshashank4023-cmyk/a3-overhead-book-scanner-software">
+        <img src="https://raw.githubusercontent.com/shashankshashank4023-cmyk/a3-overhead-book-scanner-software/main/docs/gui_preview.png" alt="A3 Overhead Book Scanner — Real Qt 6 Workstation Screenshot" width="100%" />
+      </a>
+      <br />
+      <strong><a href="https://github.com/shashankshashank4023-cmyk/a3-overhead-book-scanner-software">a3-overhead-book-scanner-software</a></strong> — <em>Real Desktop Screenshot</em><br />
+      <sub>Lock-free 30 FPS 4K UVC capture (<code>QThread</code>) · CIE LAB flat-fielding · Sauvola thresholding · 300 DPI lossless PDF export.</sub><br />
+      <sub><a href="https://github.com/shashankshashank4023-cmyk/a3-overhead-book-scanner-software">Source</a> · Python 3.11+ · PySide6 / Qt 6 · OpenCV 4.10+</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://technova-ai-production.up.railway.app">
+        <img src="./assets/cover-technova.svg" alt="TechNova AI — Live-Data-Grounded AI Assistant" width="100%" />
+      </a>
+      <br />
+      <strong><a href="https://github.com/shashankshashank4023-cmyk/technova-ai">technova-ai</a></strong> — <em>Live-Data-Grounded AI Assistant</em><br />
+      <sub>Ingests live market, crypto, weather &amp; news feeds into SQL · dual-solver + reviewer audit · inline citations &amp; measured accuracy.</sub><br />
+      <sub><a href="https://technova-ai-production.up.railway.app">Live App</a> · <a href="https://github.com/shashankshashank4023-cmyk/technova-ai">Source</a> · <a href="https://github.com/shashankshashank4023-cmyk/technova-ai/actions">CI ✓</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://infinity-universe-dun.vercel.app/">
+        <img src="https://raw.githubusercontent.com/shashankshashank4023-cmyk/infinity-universe/main/public/images/black-hole.jpg" alt="INFINITY UNIVERSE — GLSL Raymarched Black Hole Visual" width="100%" />
+      </a>
+      <br />
+      <strong><a href="https://github.com/shashankshashank4023-cmyk/infinity-universe">infinity-universe</a></strong> — <em>3D Astrophysics Observatory</em><br />
+      <sub>Custom GLSL raymarched Schwarzschild black hole (<code>rBound = 12.0</code>) · Doppler beaming · SGP4 orbits · fault-tolerant NASA telemetry.</sub><br />
+      <sub><a href="https://infinity-universe-dun.vercel.app/">Live App</a> · <a href="https://github.com/shashankshashank4023-cmyk/infinity-universe">Source</a> · <a href="https://github.com/shashankshashank4023-cmyk/infinity-universe/actions">CI ✓</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://sp-tech-mart-store.onrender.com/">
+        <img src="./assets/cover-spmart.svg" alt="SP Tech Mart — Hardware E-Commerce & PC Builder" width="100%" />
+      </a>
+      <br />
+      <strong><a href="https://github.com/shashankshashank4023-cmyk/sp-tech-mart">sp-tech-mart</a></strong> — <em>PC Hardware &amp; Custom Rig Store</em><br />
+      <sub>Stateless JWT + RBAC · pessimistic-locked inventory checkout · Razorpay signature verification · 7-step builder · H2 / MySQL 8.</sub><br />
+      <sub><a href="https://sp-tech-mart-store.onrender.com/">Live Store</a> · <a href="https://github.com/shashankshashank4023-cmyk/sp-tech-mart">Source</a> · <a href="https://github.com/shashankshashank4023-cmyk/sp-tech-mart/actions">CI ✓</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://mudra-clothing.vercel.app/">
+        <img src="./assets/cover-mudra.svg" alt="MUDRA Atelier — Dual-Runtime Luxury Commerce" width="100%" />
+      </a>
+      <br />
+      <strong><a href="https://github.com/shashankshashank4023-cmyk/mudra-clothing">mudra-clothing</a></strong> — <em>Bespoke Luxury Commerce</em><br />
+      <sub>Strict core/adapter boundary (<code>server/app.js</code> decoupled from HTTP &amp; serverless entries) · portable deployment on Render &amp; Vercel.</sub><br />
+      <sub><a href="https://mudra-clothing.vercel.app/">Live Store</a> · <a href="https://github.com/shashankshashank4023-cmyk/mudra-clothing">Source</a> · <a href="https://github.com/shashankshashank4023-cmyk/mudra-clothing/actions">CI ✓</a></sub>
+    </td>
+  </tr>
+</table>
+
+<details>
+  <summary><strong>Inspect real end-to-end Computer Vision pipeline output (A3 Overhead Book Scanner)</strong></summary>
+  <br />
+  <img src="https://raw.githubusercontent.com/shashankshashank4023-cmyk/a3-overhead-book-scanner-software/main/docs/workflow_preview.png" alt="End-to-end OpenCV A3 book scanner pipeline walkthrough" width="100%" />
+  <sub>Stages: 4K UVC capture → CIE LAB gridline suppression &amp; corner detection → 4-point homography dewarp → spine gutter split → Sauvola enhancement → 300 DPI lossless PDF.</sub>
+</details>
 
 ---
 
-### SYSTEMS
+### ARCHITECTURE
 
-| System | Engineering Abstract | Live / Source |
-| :--- | :--- | :--- |
-| **[`vexor-ai`](https://github.com/shashankshashank4023-cmyk/vexor-ai)**<br /><sub>Java 21 · Spring AI · pgvector · Redis · TS</sub> | Autonomous PR security & architecture reviewer. Verifies webhooks via `HMAC-SHA256`, enforces per-repo Redis Lua / Bucket4j rate limits, runs zero-latency deterministic static analysis **before** invoking a `pgvector` RAG + Spring AI critic loop, and dispatches work through a transactional outbox on virtual threads. | [UI](https://vexor-ui.vercel.app/) · [API](https://vexor-ai-production.up.railway.app/) · [CI](https://github.com/shashankshashank4023-cmyk/vexor-ai/actions) |
-| **[`technova-ai`](https://github.com/shashankshashank4023-cmyk/technova-ai)**<br /><sub>Java 17 · Spring Boot 3 · SQL · Docker</sub> | Live-data-grounded AI assistant that eliminates stale-weight hallucinations. Continuously ingests real-time market, crypto, weather, and news feeds into SQL, pairs web search with a dual-solver + reviewer pipeline, cites sources inline, and tracks measured accuracy. | [App](https://technova-ai-production.up.railway.app) · [CI](https://github.com/shashankshashank4023-cmyk/technova-ai/actions) |
-| **[`a3-overhead-book-scanner-software`](https://github.com/shashankshashank4023-cmyk/a3-overhead-book-scanner-software)**<br /><sub>Python 3.11+ · PySide6 · OpenCV 4.10+</sub> | Windows archival workstation for A3 bound ledgers. Lock-free 30 FPS `3840×2160` `MJPG` UVC capture in `QThread`, CIE `LAB` flat-field normalization, ruled gridline suppression, `INTER_CUBIC` homography dewarp, spine splitting, vectorized Sauvola thresholding, and lossless 300 DPI PDF export. | [Source](https://github.com/shashankshashank4023-cmyk/a3-overhead-book-scanner-software) |
-| **[`sp-tech-mart`](https://github.com/shashankshashank4023-cmyk/sp-tech-mart)**<br /><sub>Java 17 · Spring Boot 3 · MySQL 8 · React 19</sub> | Hardware e-commerce platform and 7-step custom PC builder. Implements stateless JWT + RBAC security, pessimistic-locked inventory checkout, Razorpay signature/capture verification, and single-flag H2 demo / MySQL 8 production persistence. | [Store](https://sp-tech-mart-store.onrender.com/) · [CI](https://github.com/shashankshashank4023-cmyk/sp-tech-mart/actions) |
-| **[`infinity-universe`](https://github.com/shashankshashank4023-cmyk/infinity-universe)**<br /><sub>Three.js · GLSL · R3F · Express · NASA API</sub> | Real-time 3D astrophysics observatory. Renders a custom GLSL raymarched Schwarzschild black hole with bounded lensing (`rBound = 12.0`) and relativistic Doppler beaming, SGP4 orbital propagation, and fault-tolerant NASA telemetry on desktop and mobile GPUs. | [App](https://infinity-universe-dun.vercel.app/) · [CI](https://github.com/shashankshashank4023-cmyk/infinity-universe/actions) |
-| **[`mudra-clothing`](https://github.com/shashankshashank4023-cmyk/mudra-clothing)**<br /><sub>Node.js · Express 5 · React 18 · Vite 5</sub> | Bespoke luxury commerce platform built with a strict core/adapter boundary (`server/app.js` decoupled from HTTP listener & serverless entry) and a dual-runtime persistence layer deploying unchanged to Render and Vercel. | [Store](https://mudra-clothing.vercel.app/) · [CI](https://github.com/shashankshashank4023-cmyk/mudra-clothing/actions) |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/architecture-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/architecture-light.svg" />
+  <img alt="Vexor AI system architecture blueprint" src="./assets/architecture-dark.svg" width="100%" />
+</picture>
+
+<sub>Flagship deep-dive: why this avoids common LLM-wrapper pitfalls — deterministic checks run before model calls, duplicate/force-pushed webhooks are fenced inside ACID transactions, and delivery runs asynchronously via Java 21 virtual threads.</sub>
+
+---
+
+### ROLE FIT
+
+| Hiring For | Concrete Evidence in My Public Repos |
+| :--- | :--- |
+| **Backend / Distributed Systems Engineer** | `HMAC-SHA256` webhook verification, Redis Lua / Bucket4j rate limiting, Transactional Outbox on Java 21 Virtual Threads ([`vexor-ai`](https://github.com/shashankshashank4023-cmyk/vexor-ai)), pessimistic-locked inventory checkout & Razorpay verification ([`sp-tech-mart`](https://github.com/shashankshashank4023-cmyk/sp-tech-mart)). |
+| **Applied AI / RAG Engineer** | PostgreSQL `pgvector` RAG + self-correcting Spring AI Critic Loop ([`vexor-ai`](https://github.com/shashankshashank4023-cmyk/vexor-ai)), live SQL grounding + dual-solver/reviewer verification + citation tracking & accuracy checks ([`technova-ai`](https://github.com/shashankshashank4023-cmyk/technova-ai)). |
+| **Full-Stack Engineer (Java / React / Node)** | Spring Boot 3 + React 18/19 + TypeScript + real-time SSE streaming, dual-runtime Node/serverless architecture ([`mudra-clothing`](https://github.com/shashankshashank4023-cmyk/mudra-clothing)), CI pipelines green across 5/5 web repos, Docker & cloud deploys on Railway/Vercel/Render. |
+| **Computer Vision / Graphics Engineer** | Real-time 4K UVC `QThread` capture + OpenCV CIE `LAB` normalization & Sauvola thresholding ([`a3-overhead-book-scanner-software`](https://github.com/shashankshashank4023-cmyk/a3-overhead-book-scanner-software)), GLSL raymarched Schwarzschild black hole & SGP4 mechanics ([`infinity-universe`](https://github.com/shashankshashank4023-cmyk/infinity-universe)). |
 
 ---
 
@@ -42,7 +130,7 @@ I build backend services, distributed state pipelines, and grounded AI systems �
   <img alt="Live GitHub engineering telemetry for shashankshashank4023-cmyk" src="./assets/telemetry-dark.svg" width="100%" />
 </picture>
 
-<sub>Generated inside this repository by [`scripts/update_profile.py`](./scripts/update_profile.py) and refreshed every 12 hours via [GitHub Actions](./.github/workflows/update-profile.yml) — no external card proxies, no stale screenshots.</sub>
+<sub>Generated inside this repository by [`scripts/update_profile.py`](./scripts/update_profile.py) and refreshed every 12 hours via [GitHub Actions](./.github/workflows/update-profile.yml) — zero external card proxies, zero stale screenshots.</sub>
 
 ---
 
@@ -52,16 +140,16 @@ I build backend services, distributed state pipelines, and grounded AI systems �
 | Date | Repository | Commit | Summary |
 | :--- | :--- | :--- | :--- |
 | `2026-12-10` | [`a3-overhead-book-scanner-software`](https://github.com/shashankshashank4023-cmyk/a3-overhead-book-scanner-software) | [`83f8a97`](https://github.com/shashankshashank4023-cmyk/a3-overhead-book-scanner-software/commit/83f8a979ec1910f7ea87ba77d0051a2c51890d9c) | docs: add step-by-step pipeline walkthrough to README |
-| `2026-12-05` | [`technova-ai`](https://github.com/shashankshashank4023-cmyk/technova-ai) | [`b2b2452`](https://github.com/shashankshashank4023-cmyk/technova-ai/commit/b2b24524c6107d45c444e09e9b0ae19f6403e02c) | feat: add graceful Live Data Demo Mode fallback when ANTHROPIC_API_KEY is unset |
 | `2026-12-05` | [`sp-tech-mart`](https://github.com/shashankshashank4023-cmyk/sp-tech-mart) | [`8991dbe`](https://github.com/shashankshashank4023-cmyk/sp-tech-mart/commit/8991dbeb658fb6513207e6ac696d9c2d071d3674) | chore: add GitHub Actions CI, MIT license, and developer showcase README |
-| `2026-12-04` | [`mudra-clothing`](https://github.com/shashankshashank4023-cmyk/mudra-clothing) | [`b91707b`](https://github.com/shashankshashank4023-cmyk/mudra-clothing/commit/b91707bb87200085134d24fe2b37944f7d7ddb18) | chore: add GitHub Actions CI and developer showcase README |
+| `2026-12-05` | [`technova-ai`](https://github.com/shashankshashank4023-cmyk/technova-ai) | [`b2b2452`](https://github.com/shashankshashank4023-cmyk/technova-ai/commit/b2b24524c6107d45c444e09e9b0ae19f6403e02c) | feat: add graceful Live Data Demo Mode fallback when ANTHROPIC_API_KEY is unset |
 | `2026-12-04` | [`infinity-universe`](https://github.com/shashankshashank4023-cmyk/infinity-universe) | [`d29bb52`](https://github.com/shashankshashank4023-cmyk/infinity-universe/commit/d29bb52642c98204912892015d7546ac402dfa23) | docs(oss): add CI workflow, MIT license, and architecture showcase README |
-| `2026-12-04` | [`vexor-ai`](https://github.com/shashankshashank4023-cmyk/vexor-ai) | [`e5662f7`](https://github.com/shashankshashank4023-cmyk/vexor-ai/commit/e5662f73c4ee5604b030f9883de20707f428b257) | docs(oss): add GitHub Actions CI, MIT license, and architecture README |
+| `2026-12-04` | [`mudra-clothing`](https://github.com/shashankshashank4023-cmyk/mudra-clothing) | [`b91707b`](https://github.com/shashankshashank4023-cmyk/mudra-clothing/commit/b91707bb87200085134d24fe2b37944f7d7ddb18) | chore: add GitHub Actions CI and developer showcase README |
+| `2026-12-04` | [`vexor-ai`](https://github.com/shashankshashank4023-cmyk/vexor-ai) | [`0b3fe0a`](https://github.com/shashankshashank4023-cmyk/vexor-ai/commit/0b3fe0a9e708ecb2021d259f4b613a81912179c5) | style(ui): unify entire inside workbench and diff viewer in pure black and white monochrome |
 <!-- ACTIVITY:END -->
 
 ---
 
-### STANCES
+### ENGINEERING STANCES
 
 1. **Deterministic code before models.** Parse, validate, lock, and enforce invariants in plain code first. Bring an LLM in only where synthesis or ambiguity genuinely lives — then verify its output.
 2. **Design for the retry, not the first request.** Duplicate webhooks, force-pushes, partial network drops, and concurrent checkouts are normal traffic. Idempotency keys, outboxes, and DB locks beat hope.
@@ -89,4 +177,4 @@ infra / ci    docker · github actions · railway · vercel · render · linux /
 - **X:** [@Shashanknj](https://x.com/Shashanknj)
 - **Email:** [shashankshashank4023@gmail.com](mailto:shashankshashank4023@gmail.com)
 
-<sub>Open to architecture discussions, code reviews, issues, and PRs across any repository above. Bangalore, Karnataka, India.</sub>
+<sub>Open to full-time engineering roles, architecture discussions, issues, and PRs. Bangalore, Karnataka, India.</sub>
