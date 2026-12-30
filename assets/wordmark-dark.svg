@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="172" viewBox="0 0 960 172" role="img" aria-label="Shashank Gowda — Engineer's Manual">
+  <rect x="0.75" y="0.75" width="958.5" height="170.5" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+
+  <!-- Unix manpage header bar -->
+  <g font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#7d8590" letter-spacing="0.9">
+    <text x="36" y="34">SHASHANK(1)</text>
+    <text x="480" y="34" text-anchor="middle">ENGINEER'S MANUAL</text>
+    <text x="924" y="34" text-anchor="end">BANGALORE, IN</text>
+  </g>
+
+  <line x1="36" y1="48" x2="924" y2="48" stroke="#21262d" stroke-width="1"/>
+
+  <!-- Wordmark -->
+  <text x="36" y="106" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="44" font-weight="600" letter-spacing="-1.1">
+    Shashank Gowda
+  </text>
+
+  <!-- Right-side minimal status indicator -->
+  <g font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5">
+    <rect x="752" y="76" width="172" height="28" rx="14" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <circle cx="771" cy="90" r="4" fill="#3fb950"/>
+    <text x="783" y="94" fill="#e6edf3">6 systems · 5/5 CI</text>
+  </g>
+
+  <!-- Clean descriptor -->
+  <text x="38" y="138" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13.5">
+    backend systems  /  distributed state  /  applied ai  /  java 21 &amp; python
+  </text>
+  <text x="924" y="138" fill="#484f58" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" text-anchor="end">
+    rev 2026.12
+  </text>
+</svg>
