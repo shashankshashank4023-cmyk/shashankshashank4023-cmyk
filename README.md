@@ -40,10 +40,10 @@
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/shashankshashank4023-cmyk/a3-overhead-book-scanner-software">
-        <img src="https://raw.githubusercontent.com/shashankshashank4023-cmyk/a3-overhead-book-scanner-software/main/docs/gui_preview.png" alt="A3 Overhead Book Scanner — Real Qt 6 Workstation Screenshot" width="100%" />
+        <img src="./assets/cover-scanner.svg" alt="A3 Overhead Book Scanner — 4K OpenCV Archival Workstation" width="100%" />
       </a>
       <br />
-      <strong><a href="https://github.com/shashankshashank4023-cmyk/a3-overhead-book-scanner-software">a3-overhead-book-scanner-software</a></strong> — <em>Real Desktop Screenshot</em><br />
+      <strong><a href="https://github.com/shashankshashank4023-cmyk/a3-overhead-book-scanner-software">a3-overhead-book-scanner-software</a></strong> — <em>4K Archival Workstation</em><br />
       <sub>Lock-free 30 FPS 4K UVC capture (<code>QThread</code>) · CIE LAB flat-fielding · Sauvola thresholding · 300 DPI lossless PDF export.</sub><br />
       <sub><a href="https://github.com/shashankshashank4023-cmyk/a3-overhead-book-scanner-software">Source</a> · Python 3.11+ · PySide6 / Qt 6 · OpenCV 4.10+</sub>
     </td>
