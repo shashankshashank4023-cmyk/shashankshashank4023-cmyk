@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/shashank-gowda-37241927b"><img src="https://img.shields.io/badge/LinkedIn-shashank--gowda-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/shashank-gowda-nj17"><img src="https://img.shields.io/badge/LinkedIn-shashank--gowda--nj17-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:shashankshashank4023@gmail.com"><img src="https://img.shields.io/badge/Email-shashankshashank4023%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://github.com/shashankshashank4023-cmyk"><img src="https://img.shields.io/badge/GitHub-shashankshashank4023--cmyk-181717?style=flat&logo=github&logoColor=white" alt="GitHub" /></a>
   <img src="https://img.shields.io/badge/LeetCode-250%2B%20Solved-FFA116?style=flat&logo=leetcode&logoColor=white" alt="LeetCode 250+ Solved" />
