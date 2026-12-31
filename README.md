@@ -63,10 +63,10 @@ I build backend-heavy applications in Java 21, Spring Boot, and SQL/NoSQL databa
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/shashankshashank4023-cmyk/a3-overhead-book-scanner-software"><img src="https://raw.githubusercontent.com/shashankshashank4023-cmyk/a3-overhead-book-scanner-software/main/docs/gui_preview.png" alt="A3 Overhead Book Scanner Qt 6 workstation GUI screenshot" width="100%" /></a><br />
+      <a href="https://github.com/shashankshashank4023-cmyk/a3-overhead-book-scanner-software"><img src="./assets/cover-scanner.svg" alt="A3 Overhead Book Scanner 4K OpenCV archival workstation preview" width="100%" /></a><br />
       <strong>3. <a href="https://github.com/shashankshashank4023-cmyk/a3-overhead-book-scanner-software">a3-overhead-book-scanner-software</a></strong> — <em>4K CV Workstation</em><br />
       <sub>Python 3.11+ · PySide6 / Qt 6 · OpenCV 4.10+ · CIE LAB · Sauvola B&amp;W · SQLite WAL · 300 DPI PDF</sub><br />
-      <sub><a href="https://github.com/shashankshashank4023-cmyk/a3-overhead-book-scanner-software">Source</a> · Real desktop workstation screenshot above</sub>
+      <sub><a href="https://github.com/shashankshashank4023-cmyk/a3-overhead-book-scanner-software">Source</a> · Pipeline &amp; GUI screenshots inside deep-dive</sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://sp-tech-mart-store.onrender.com/"><img src="./assets/cover-spmart.svg" alt="SP Tech Mart hardware e-commerce and 7-step PC builder preview" width="100%" /></a><br />
@@ -83,10 +83,10 @@ I build backend-heavy applications in Java 21, Spring Boot, and SQL/NoSQL databa
       <sub><a href="https://mudra-clothing.vercel.app/">Live Store</a> · <a href="https://github.com/shashankshashank4023-cmyk/mudra-clothing">Source</a> · <a href="https://github.com/shashankshashank4023-cmyk/mudra-clothing/actions">CI ✓</a></sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://infinity-universe-dun.vercel.app/"><img src="https://raw.githubusercontent.com/shashankshashank4023-cmyk/infinity-universe/main/public/images/black-hole.jpg" alt="INFINITY UNIVERSE GLSL raymarched Schwarzschild black hole render" width="100%" /></a><br />
+      <a href="https://infinity-universe-dun.vercel.app/"><img src="https://raw.githubusercontent.com/shashankshashank4023-cmyk/infinity-universe/main/public/images/universe-4k.jpg" alt="INFINITY UNIVERSE spiral galaxy and cosmic nebula live 3D space demo" width="100%" /></a><br />
       <strong>6. <a href="https://github.com/shashankshashank4023-cmyk/infinity-universe">infinity-universe</a></strong> — <em>3D Space Observatory</em><br />
       <sub>Three.js · React Three Fiber · GLSL Raymarching · SGP4 Orbits · Resilient NASA Proxy</sub><br />
-      <sub><a href="https://infinity-universe-dun.vercel.app/">Live App</a> · <a href="https://github.com/shashankshashank4023-cmyk/infinity-universe">Source</a> · <a href="https://github.com/shashankshashank4023-cmyk/infinity-universe/actions">CI ✓</a></sub>
+      <sub><a href="https://infinity-universe-dun.vercel.app/">Live Space Demo</a> · <a href="https://github.com/shashankshashank4023-cmyk/infinity-universe">Source</a> · <a href="https://github.com/shashankshashank4023-cmyk/infinity-universe/actions">CI ✓</a></sub>
     </td>
   </tr>
 </table>
@@ -154,9 +154,11 @@ flowchart LR
 </details>
 
 <details>
-  <summary><strong>▸ A3 Overhead Book Scanner — Real 4-Stage OpenCV Pipeline Walkthrough</strong></summary>
+  <summary><strong>▸ A3 Overhead Book Scanner — Real Workstation GUI &amp; 4-Stage OpenCV Pipeline</strong></summary>
   <br />
   <img src="https://raw.githubusercontent.com/shashankshashank4023-cmyk/a3-overhead-book-scanner-software/main/docs/workflow_preview.png" alt="Real 4-stage OpenCV A3 book scanner pipeline walkthrough" width="100%" />
+  <br /><br />
+  <img src="https://raw.githubusercontent.com/shashankshashank4023-cmyk/a3-overhead-book-scanner-software/main/docs/gui_preview.png" alt="Real A3 Overhead Book Scanner Qt 6 workstation GUI screenshot" width="100%" />
   <sub>Lock-free 30 FPS 4K MJPG capture (<code>QThread</code> + <code>deque(maxlen=1)</code>) → CIE LAB grid suppression &amp; 4-point homography dewarp → spine gutter split → Archival Color / Grayscale / Sauvola B&amp;W → WAL SQLite session → 300 DPI lossless PDF (<code>img2pdf</code>).</sub>
 </details>
 
@@ -172,6 +174,8 @@ flowchart LR
 <details>
   <summary><strong>▸ INFINITY UNIVERSE — GLSL Raymarching, SGP4 Orbits &amp; Fault-Tolerant NASA Proxy</strong></summary>
   <br />
+  <img src="https://raw.githubusercontent.com/shashankshashank4023-cmyk/infinity-universe/main/public/images/black-hole.jpg" alt="INFINITY UNIVERSE GLSL raymarched Schwarzschild black hole visual" width="100%" />
+  <br /><br />
   <ul>
     <li><strong>Custom GLSL Schwarzschild black hole:</strong> Analytical ray-entry onto <code>rBound = 12.0</code> lensing sphere with photon-sphere ring, warped accretion disk, and relativistic Doppler beaming controls.</li>
     <li><strong>Adaptive GPU profiling:</strong> Scales particle budgets, shader steps, and postprocessing automatically across mobile and desktop GPUs.</li>

@@ -87,6 +87,18 @@ SNAPSHOT = {
     ],
 }
 
+# Flagship repos pinned to the top of the live telemetry dashboard matrix.
+PINNED_ORDER = ["vexor-ai", "technova-ai"]
+
+
+def sort_repos_for_dashboard(repos: list[dict]) -> list[dict]:
+    def key(r: dict) -> tuple[int, str]:
+        name = r["name"]
+        rank = PINNED_ORDER.index(name) if name in PINNED_ORDER else len(PINNED_ORDER)
+        return (rank, name)
+    return sorted(repos, key=lambda r: (key(r)[0], -int(r["pushed_at"].replace("-", "") or "0"), r["name"]))
+
+
 # Known live production deployments across project repositories.
 LIVE_DEPLOYED_REPOS = {
     "vexor-ai",
@@ -178,7 +190,7 @@ def fetch_live_data() -> dict:
     return {
         "generated_at": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d"),
         "live_deployments": sum(1 for r in repos if r["name"] in LIVE_DEPLOYED_REPOS),
-        "repos": sorted(repos, key=lambda x: x["pushed_at"], reverse=True),
+        "repos": sort_repos_for_dashboard(repos),
         "commits": picked[:6],
     }
 
@@ -366,7 +378,8 @@ def update_readme_activity(data: dict) -> None:
 def main() -> int:
     ASSETS_DIR.mkdir(parents=True, exist_ok=True)
     if "--snapshot" in sys.argv:
-        data = SNAPSHOT
+        data = dict(SNAPSHOT)
+        data["repos"] = sort_repos_for_dashboard(list(SNAPSHOT["repos"]))
     else:
         data = fetch_live_data()
 
