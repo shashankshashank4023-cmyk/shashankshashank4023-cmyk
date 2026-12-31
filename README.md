@@ -49,13 +49,13 @@ I build backend-heavy applications in Java 21, Spring Boot, and SQL/NoSQL databa
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://vexor-ui.vercel.app/"><img src="./assets/cover-vexor.svg" alt="Vexor AI autonomous PR security review workbench preview" width="100%" /></a><br />
+      <a href="https://vexor-ui.vercel.app/"><img src="./assets/vexor-workbench.jpg" alt="Vexor AI PR security review workbench UI preview" width="100%" /></a><br />
       <strong>1. <a href="https://github.com/shashankshashank4023-cmyk/vexor-ai">vexor-ai</a></strong> — <em>PR Security Reviewer</em><br />
       <sub>Java 21 · Spring Boot 3.4 · Spring AI · pgvector · Redis Lua · Virtual Threads · React/TS</sub><br />
       <sub><a href="https://vexor-ui.vercel.app/">Live UI</a> · <a href="https://vexor-ai-production.up.railway.app/">API</a> · <a href="https://github.com/shashankshashank4023-cmyk/vexor-ai">Source</a> · <a href="https://github.com/shashankshashank4023-cmyk/vexor-ai/actions">CI ✓</a></sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://technova-ai-production.up.railway.app"><img src="./assets/cover-technova.svg" alt="TechNova AI live-data-grounded assistant preview" width="100%" /></a><br />
+      <a href="https://technova-ai-production.up.railway.app"><img src="./assets/technova-showcase.png" alt="TechNova AI real mobile app screenshots showing home and chat views" width="100%" /></a><br />
       <strong>2. <a href="https://github.com/shashankshashank4023-cmyk/technova-ai">technova-ai</a></strong> — <em>Live-Data AI Assistant</em><br />
       <sub>Java 17 · Spring Boot 3.3 · SQL/MongoDB · Caffeine · SSE · Vanilla JS PWA · Anthropic API</sub><br />
       <sub><a href="https://technova-ai-production.up.railway.app">Live App</a> · <a href="https://github.com/shashankshashank4023-cmyk/technova-ai">Source</a> · <a href="https://github.com/shashankshashank4023-cmyk/technova-ai/actions">CI ✓</a></sub>
@@ -63,30 +63,30 @@ I build backend-heavy applications in Java 21, Spring Boot, and SQL/NoSQL databa
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/shashankshashank4023-cmyk/a3-overhead-book-scanner-software"><img src="./assets/cover-scanner.svg" alt="A3 Overhead Book Scanner 4K OpenCV archival workstation preview" width="100%" /></a><br />
-      <strong>3. <a href="https://github.com/shashankshashank4023-cmyk/a3-overhead-book-scanner-software">a3-overhead-book-scanner-software</a></strong> — <em>4K CV Workstation</em><br />
-      <sub>Python 3.11+ · PySide6 / Qt 6 · OpenCV 4.10+ · CIE LAB · Sauvola B&amp;W · SQLite WAL · 300 DPI PDF</sub><br />
-      <sub><a href="https://github.com/shashankshashank4023-cmyk/a3-overhead-book-scanner-software">Source</a> · Pipeline &amp; GUI screenshots inside deep-dive</sub>
-    </td>
-    <td width="50%" valign="top">
       <a href="https://sp-tech-mart-store.onrender.com/"><img src="./assets/cover-spmart.svg" alt="SP Tech Mart hardware e-commerce and 7-step PC builder preview" width="100%" /></a><br />
-      <strong>4. <a href="https://github.com/shashankshashank4023-cmyk/sp-tech-mart">sp-tech-mart</a></strong> — <em>PC Hardware &amp; Custom Rig Store</em><br />
+      <strong>3. <a href="https://github.com/shashankshashank4023-cmyk/sp-tech-mart">sp-tech-mart</a></strong> — <em>PC Hardware &amp; Custom Rig Store</em><br />
       <sub>Java 17 · Spring Boot 3.4 · JWT/RBAC · Pessimistic Locks · Razorpay · MySQL 8/H2 · React 19</sub><br />
       <sub><a href="https://sp-tech-mart-store.onrender.com/">Live Store</a> · <a href="https://github.com/shashankshashank4023-cmyk/sp-tech-mart">Source</a> · <a href="https://github.com/shashankshashank4023-cmyk/sp-tech-mart/actions">CI ✓</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://infinity-universe-dun.vercel.app/"><img src="https://raw.githubusercontent.com/shashankshashank4023-cmyk/infinity-universe/main/public/images/universe-4k.jpg" alt="INFINITY UNIVERSE spiral galaxy and cosmic nebula live 3D space demo" width="100%" /></a><br />
+      <strong>4. <a href="https://github.com/shashankshashank4023-cmyk/infinity-universe">infinity-universe</a></strong> — <em>3D Space Observatory</em><br />
+      <sub>Three.js · React Three Fiber · GLSL Raymarching · SGP4 Orbits · Resilient NASA Proxy</sub><br />
+      <sub><a href="https://infinity-universe-dun.vercel.app/">Live Space Demo</a> · <a href="https://github.com/shashankshashank4023-cmyk/infinity-universe">Source</a> · <a href="https://github.com/shashankshashank4023-cmyk/infinity-universe/actions">CI ✓</a></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://mudra-clothing.vercel.app/"><img src="./assets/cover-mudra.svg" alt="MUDRA Atelier dual-runtime luxury menswear commerce preview" width="100%" /></a><br />
+      <a href="https://mudra-clothing.vercel.app/"><img src="./assets/mudra-ui.jpg" alt="MUDRA Atelier luxury menswear storefront UI preview" width="100%" /></a><br />
       <strong>5. <a href="https://github.com/shashankshashank4023-cmyk/mudra-clothing">mudra-clothing</a></strong> — <em>Dual-Runtime Luxury Commerce</em><br />
       <sub>React 18 · Vite · Express 5 · Portable Node &amp; Vercel Serverless Core · COD Validation Engine</sub><br />
       <sub><a href="https://mudra-clothing.vercel.app/">Live Store</a> · <a href="https://github.com/shashankshashank4023-cmyk/mudra-clothing">Source</a> · <a href="https://github.com/shashankshashank4023-cmyk/mudra-clothing/actions">CI ✓</a></sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://infinity-universe-dun.vercel.app/"><img src="https://raw.githubusercontent.com/shashankshashank4023-cmyk/infinity-universe/main/public/images/universe-4k.jpg" alt="INFINITY UNIVERSE spiral galaxy and cosmic nebula live 3D space demo" width="100%" /></a><br />
-      <strong>6. <a href="https://github.com/shashankshashank4023-cmyk/infinity-universe">infinity-universe</a></strong> — <em>3D Space Observatory</em><br />
-      <sub>Three.js · React Three Fiber · GLSL Raymarching · SGP4 Orbits · Resilient NASA Proxy</sub><br />
-      <sub><a href="https://infinity-universe-dun.vercel.app/">Live Space Demo</a> · <a href="https://github.com/shashankshashank4023-cmyk/infinity-universe">Source</a> · <a href="https://github.com/shashankshashank4023-cmyk/infinity-universe/actions">CI ✓</a></sub>
+      <a href="https://github.com/shashankshashank4023-cmyk/a3-overhead-book-scanner-software"><img src="./assets/cover-scanner.svg" alt="A3 Overhead Book Scanner 4K OpenCV archival workstation preview" width="100%" /></a><br />
+      <strong>6. <a href="https://github.com/shashankshashank4023-cmyk/a3-overhead-book-scanner-software">a3-overhead-book-scanner-software</a></strong> — <em>4K CV Workstation</em><br />
+      <sub>Python 3.11+ · PySide6 / Qt 6 · OpenCV 4.10+ · CIE LAB · Sauvola B&amp;W · SQLite WAL · 300 DPI PDF</sub><br />
+      <sub><a href="https://github.com/shashankshashank4023-cmyk/a3-overhead-book-scanner-software">Source</a> · Pipeline &amp; GUI screenshots inside deep-dive</sub>
     </td>
   </tr>
 </table>
@@ -151,6 +151,11 @@ flowchart LR
     <li><strong>Profile-switched <code>ConversationStore</code>:</strong> SQL by default, MongoDB under <code>SPRING_PROFILES_ACTIVE=mongo</code>.</li>
     <li><strong>Caffeine per-IP rate limiter:</strong> Protects paid endpoints with zero Redis ops overhead (single-instance trade-off).</li>
   </ul>
+  <p align="center">
+    <img alt="TechNova AI home screen showing prompt starters" src="./assets/technova-home.jpg" width="38%" />
+    &nbsp;&nbsp;
+    <img alt="TechNova AI chat screen showing voice, copy, listen, retry, and follow-up chips" src="./assets/technova-chat.jpg" width="38%" />
+  </p>
 </details>
 
 <details>
@@ -243,9 +248,9 @@ flowchart LR
 | Date | Repository | Commit | Summary |
 | :--- | :--- | :--- | :--- |
 | `2026-12-10` | [`a3-overhead-book-scanner-software`](https://github.com/shashankshashank4023-cmyk/a3-overhead-book-scanner-software) | [`83f8a97`](https://github.com/shashankshashank4023-cmyk/a3-overhead-book-scanner-software/commit/83f8a979ec1910f7ea87ba77d0051a2c51890d9c) | docs: add step-by-step pipeline walkthrough to README |
-| `2026-12-05` | [`technova-ai`](https://github.com/shashankshashank4023-cmyk/technova-ai) | [`b2b2452`](https://github.com/shashankshashank4023-cmyk/technova-ai/commit/b2b24524c6107d45c444e09e9b0ae19f6403e02c) | feat: add graceful Live Data Demo Mode fallback when ANTHROPIC_API_KEY is unset |
 | `2026-12-05` | [`sp-tech-mart`](https://github.com/shashankshashank4023-cmyk/sp-tech-mart) | [`8991dbe`](https://github.com/shashankshashank4023-cmyk/sp-tech-mart/commit/8991dbeb658fb6513207e6ac696d9c2d071d3674) | chore: add GitHub Actions CI, MIT license, and developer showcase README |
-| `2026-12-04` | [`mudra-clothing`](https://github.com/shashankshashank4023-cmyk/mudra-clothing) | [`b91707b`](https://github.com/shashankshashank4023-cmyk/mudra-clothing/commit/b91707bb87200085134d24fe2b37944f7d7ddb18) | chore: add GitHub Actions CI and developer showcase README |
+| `2026-12-05` | [`technova-ai`](https://github.com/shashankshashank4023-cmyk/technova-ai) | [`b2b2452`](https://github.com/shashankshashank4023-cmyk/technova-ai/commit/b2b24524c6107d45c444e09e9b0ae19f6403e02c) | feat: add graceful Live Data Demo Mode fallback when ANTHROPIC_API_KEY is unset |
 | `2026-12-04` | [`infinity-universe`](https://github.com/shashankshashank4023-cmyk/infinity-universe) | [`d29bb52`](https://github.com/shashankshashank4023-cmyk/infinity-universe/commit/d29bb52642c98204912892015d7546ac402dfa23) | docs(oss): add CI workflow, MIT license, and architecture showcase README |
-| `2026-12-04` | [`vexor-ai`](https://github.com/shashankshashank4023-cmyk/vexor-ai) | [`e5662f7`](https://github.com/shashankshashank4023-cmyk/vexor-ai/commit/e5662f73c4ee5604b030f9883de20707f428b257) | docs(oss): add GitHub Actions CI, MIT license, and architecture README |
+| `2026-12-04` | [`mudra-clothing`](https://github.com/shashankshashank4023-cmyk/mudra-clothing) | [`b91707b`](https://github.com/shashankshashank4023-cmyk/mudra-clothing/commit/b91707bb87200085134d24fe2b37944f7d7ddb18) | chore: add GitHub Actions CI and developer showcase README |
+| `2026-12-04` | [`vexor-ai`](https://github.com/shashankshashank4023-cmyk/vexor-ai) | [`0b3fe0a`](https://github.com/shashankshashank4023-cmyk/vexor-ai/commit/0b3fe0a9e708ecb2021d259f4b613a81912179c5) | style(ui): unify entire inside workbench and diff viewer in pure black and white monochrome |
 <!-- ACTIVITY:END -->

@@ -87,16 +87,22 @@ SNAPSHOT = {
     ],
 }
 
-# Flagship repos pinned to the top of the live telemetry dashboard matrix.
+# Flagship repos pinned to the top and secondary repos placed last in the dashboard matrix.
 PINNED_ORDER = ["vexor-ai", "technova-ai"]
+LAST_ORDER = ["a3-overhead-book-scanner-software"]
 
 
 def sort_repos_for_dashboard(repos: list[dict]) -> list[dict]:
-    def key(r: dict) -> tuple[int, str]:
+    def key(r: dict) -> tuple[int, int, str]:
         name = r["name"]
-        rank = PINNED_ORDER.index(name) if name in PINNED_ORDER else len(PINNED_ORDER)
-        return (rank, name)
-    return sorted(repos, key=lambda r: (key(r)[0], -int(r["pushed_at"].replace("-", "") or "0"), r["name"]))
+        if name in PINNED_ORDER:
+            rank = PINNED_ORDER.index(name)
+        elif name in LAST_ORDER:
+            rank = len(PINNED_ORDER) + 1 + LAST_ORDER.index(name)
+        else:
+            rank = len(PINNED_ORDER)
+        return (rank, -int(r["pushed_at"].replace("-", "") or "0"), name)
+    return sorted(repos, key=key)
 
 
 # Known live production deployments across project repositories.
