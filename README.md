@@ -55,7 +55,7 @@ I build backend-heavy applications in Java 21, Spring Boot, and SQL/NoSQL databa
       <sub><a href="https://vexor-ui.vercel.app/">Live UI</a> · <a href="https://vexor-ai-production.up.railway.app/">API</a> · <a href="https://github.com/shashankshashank4023-cmyk/vexor-ai">Source</a> · <a href="https://github.com/shashankshashank4023-cmyk/vexor-ai/actions">CI ✓</a></sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://technova-ai-production.up.railway.app"><img src="./assets/technova-showcase-4k.jpg" alt="TechNova AI live application screenshot showing Today's briefing and prompt starters" width="100%" /></a><br />
+      <a href="https://technova-ai-production.up.railway.app"><img src="./assets/technova-web-4k.jpg" alt="TechNova AI desktop website interface showing Chat, Think, Build, Create modes and Today's briefing" width="100%" /></a><br />
       <strong>2. <a href="https://github.com/shashankshashank4023-cmyk/technova-ai">technova-ai</a></strong> — <em>Live-Data AI Assistant</em><br />
       <sub>Java 17 · Spring Boot 3.3 · SQL/MongoDB · Caffeine · SSE · Vanilla JS PWA · Anthropic API</sub><br />
       <sub><a href="https://technova-ai-production.up.railway.app">Live App</a> · <a href="https://github.com/shashankshashank4023-cmyk/technova-ai">Source</a> · <a href="https://github.com/shashankshashank4023-cmyk/technova-ai/actions">CI ✓</a></sub>
@@ -152,7 +152,7 @@ flowchart LR
     <li><strong>Caffeine per-IP rate limiter:</strong> Protects paid endpoints with zero Redis ops overhead (single-instance trade-off).</li>
   </ul>
   <p align="center">
-    <img alt="TechNova AI app interface showing Today's briefing and live USD to INR prompt" src="./assets/technova-only.jpg" width="42%" />
+    <img alt="TechNova AI desktop website interface preview" src="./assets/technova-web-4k.jpg" width="100%" />
   </p>
 </details>
 
