@@ -69,7 +69,7 @@ I build backend-heavy applications in Java 21, Spring Boot, and SQL/NoSQL databa
       <sub><a href="https://sp-tech-mart-store.onrender.com/">Live Store</a> · <a href="https://github.com/shashankshashank4023-cmyk/sp-tech-mart">Source</a> · <a href="https://github.com/shashankshashank4023-cmyk/sp-tech-mart/actions">CI ✓</a></sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://infinity-universe-dun.vercel.app/"><img src="https://raw.githubusercontent.com/shashankshashank4023-cmyk/infinity-universe/main/public/images/universe-4k.jpg" alt="INFINITY UNIVERSE spiral galaxy and cosmic nebula live 3D space demo" width="100%" /></a><br />
+      <a href="https://infinity-universe-dun.vercel.app/"><img src="./assets/infinity-universe-hero.jpg" alt="INFINITY UNIVERSE — Explore, Learn, Discover, Beyond Limits hero banner" width="100%" /></a><br />
       <strong>4. <a href="https://github.com/shashankshashank4023-cmyk/infinity-universe">infinity-universe</a></strong> — <em>3D Space Observatory</em><br />
       <sub>Three.js · React Three Fiber · GLSL Raymarching · SGP4 Orbits · Resilient NASA Proxy</sub><br />
       <sub><a href="https://infinity-universe-dun.vercel.app/">Live Space Demo</a> · <a href="https://github.com/shashankshashank4023-cmyk/infinity-universe">Source</a> · <a href="https://github.com/shashankshashank4023-cmyk/infinity-universe/actions">CI ✓</a></sub>
@@ -177,7 +177,7 @@ flowchart LR
 <details>
   <summary><strong>▸ INFINITY UNIVERSE — GLSL Raymarching, SGP4 Orbits &amp; Fault-Tolerant NASA Proxy</strong></summary>
   <br />
-  <img src="https://raw.githubusercontent.com/shashankshashank4023-cmyk/infinity-universe/main/public/images/black-hole.jpg" alt="INFINITY UNIVERSE GLSL raymarched Schwarzschild black hole visual" width="100%" />
+  <img src="https://raw.githubusercontent.com/shashankshashank4023-cmyk/infinity-universe/main/public/images/black-hole.jpg" alt="INFINITY UNIVERSE — Explore, Learn, Discover, Beyond Limits hero banner" width="100%" />
   <br /><br />
   <ul>
     <li><strong>Custom GLSL Schwarzschild black hole:</strong> Analytical ray-entry onto <code>rBound = 12.0</code> lensing sphere with photon-sphere ring, warped accretion disk, and relativistic Doppler beaming controls.</li>
