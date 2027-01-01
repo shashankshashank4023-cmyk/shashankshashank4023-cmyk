@@ -83,7 +83,7 @@ I build backend-heavy applications in Java 21, Spring Boot, and SQL/NoSQL databa
       <sub><a href="https://mudra-clothing.vercel.app/">Live Store</a> · <a href="https://github.com/shashankshashank4023-cmyk/mudra-clothing">Source</a> · <a href="https://github.com/shashankshashank4023-cmyk/mudra-clothing/actions">CI ✓</a></sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/shashankshashank4023-cmyk/a3-overhead-book-scanner-software"><img src="./assets/cover-scanner.svg" alt="A3 Overhead Book Scanner 4K OpenCV archival workstation preview" width="100%" /></a><br />
+      <a href="https://github.com/shashankshashank4023-cmyk/a3-overhead-book-scanner-software"><img src="./assets/scanner-hero-4k.png" alt="A3 Overhead Book and PDF Scanner 4K Qt 6 GUI workstation showing live 3840x2160 UVC feed, A3 corner handles, spine split, and 6-feature strip" width="100%" /></a><br />
       <strong>6. <a href="https://github.com/shashankshashank4023-cmyk/a3-overhead-book-scanner-software">a3-overhead-book-scanner-software</a></strong> — <em>4K CV Workstation</em><br />
       <sub>Python 3.11+ · PySide6 / Qt 6 · OpenCV 4.10+ · CIE LAB · Sauvola B&amp;W · SQLite WAL · 300 DPI PDF</sub><br />
       <sub><a href="https://github.com/shashankshashank4023-cmyk/a3-overhead-book-scanner-software">Source</a> · Pipeline &amp; GUI screenshots inside deep-dive</sub>
