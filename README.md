@@ -86,7 +86,7 @@ I build backend-heavy applications in Java 21, Spring Boot, and SQL/NoSQL databa
       <a href="https://github.com/shashankshashank4023-cmyk/a3-overhead-book-scanner-software"><img src="./assets/scanner-showcase.jpg" alt="A3 Overhead Book and PDF Scanner realistic UI showcase showing live 4K camera feed, cyan A3 corners, amber spine split, and 300 DPI PDF export" width="100%" /></a><br />
       <strong>6. <a href="https://github.com/shashankshashank4023-cmyk/a3-overhead-book-scanner-software">a3-overhead-book-scanner-software</a></strong> — <em>4K CV Workstation</em><br />
       <sub>Python 3.11+ · PySide6 / Qt 6 · OpenCV 4.10+ · CIE LAB · Sauvola B&amp;W · SQLite WAL · 300 DPI PDF</sub><br />
-      <sub><a href="https://github.com/shashankshashank4023-cmyk/a3-overhead-book-scanner-software">Source</a> · <a href="https://github.com/shashankshashank4023-cmyk/a3-overhead-book-scanner-software/actions">CI</a> · Real GUI screenshots inside deep-dive</sub>
+      <sub><a href="https://github.com/shashankshashank4023-cmyk/a3-overhead-book-scanner-software">Source</a> · <a href="https://github.com/shashankshashank4023-cmyk/a3-overhead-book-scanner-software/actions">CI ✓</a> · Real GUI screenshots inside deep-dive</sub>
     </td>
   </tr>
 </table>
@@ -194,7 +194,7 @@ flowchart LR
 | :--- | :--- |
 | **Backend / Distributed Systems** | HMAC-SHA256 webhooks, Redis Lua / Bucket4j limiting, Transactional Outbox on Java 21 Virtual Threads ([`vexor-ai`](https://github.com/shashankshashank4023-cmyk/vexor-ai)), pessimistic-locked checkout &amp; Razorpay verification ([`sp-tech-mart`](https://github.com/shashankshashank4023-cmyk/sp-tech-mart)). |
 | **Applied AI / RAG Engineer** | `pgvector` HNSW RAG + Spring AI critic pass ([`vexor-ai`](https://github.com/shashankshashank4023-cmyk/vexor-ai)), live SQL grounding + dual-solver/judge verification + feedback telemetry ([`technova-ai`](https://github.com/shashankshashank4023-cmyk/technova-ai)). |
-| **Full-Stack (Java / React / Node)** | Spring Boot 3 + React 18/19 + TypeScript + SSE streaming + dual-runtime Node/Vercel core ([`mudra-clothing`](https://github.com/shashankshashank4023-cmyk/mudra-clothing)), CI green on 5/5 web repos. |
+| **Full-Stack (Java / React / Node)** | Spring Boot 3 + React 18/19 + TypeScript + SSE streaming + dual-runtime Node/Vercel core ([`mudra-clothing`](https://github.com/shashankshashank4023-cmyk/mudra-clothing)), CI green on 6/6 repos (5 web + 1 desktop CV). |
 | **Computer Vision / 3D Graphics** | 4K UVC `QThread` capture + OpenCV CIE LAB / Sauvola pipeline ([`a3-overhead-book-scanner-software`](https://github.com/shashankshashank4023-cmyk/a3-overhead-book-scanner-software)), GLSL raymarching + SGP4 orbits ([`infinity-universe`](https://github.com/shashankshashank4023-cmyk/infinity-universe)). |
 
 ---
