@@ -77,7 +77,7 @@ I build backend-heavy applications in Java 21, Spring Boot, and SQL/NoSQL databa
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://mudra-clothing.vercel.app/"><img src="./assets/mudra-ui.jpg" alt="MUDRA Atelier luxury menswear storefront UI preview" width="100%" /></a><br />
+      <a href="https://mudra-clothing.vercel.app/"><img src="./assets/mudra-hero-4k.png" alt="MUDRA Atelier live storefront screenshot with 6 engineering features in 4K" width="100%" /></a><br />
       <strong>5. <a href="https://github.com/shashankshashank4023-cmyk/mudra-clothing">mudra-clothing</a></strong> — <em>Dual-Runtime Luxury Commerce</em><br />
       <sub>React 18 · Vite · Express 5 · Portable Node &amp; Vercel Serverless Core · COD Validation Engine</sub><br />
       <sub><a href="https://mudra-clothing.vercel.app/">Live Store</a> · <a href="https://github.com/shashankshashank4023-cmyk/mudra-clothing">Source</a> · <a href="https://github.com/shashankshashank4023-cmyk/mudra-clothing/actions">CI ✓</a></sub>
