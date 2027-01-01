@@ -49,7 +49,7 @@ I build backend-heavy applications in Java 21, Spring Boot, and SQL/NoSQL databa
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://vexor-ui.vercel.app/"><img src="./assets/vexor-hd-4k.png" alt="Vexor AI native 4K desktop security review dashboard showing split diff, entropy scan, pgvector match, and critic pass" width="100%" /></a><br />
+      <a href="https://vexor-ui.vercel.app/"><img src="./assets/vexor-signin.jpg" alt="Vexor AI dark-mode workspace sign-in screen showing Hybrid Static + Critic Loop Engine, Transactional Outbox, Segregation of Duties, and evaluation accounts" width="100%" /></a><br />
       <strong>1. <a href="https://github.com/shashankshashank4023-cmyk/vexor-ai">vexor-ai</a></strong> — <em>PR Security Reviewer</em><br />
       <sub>Java 21 · Spring Boot 3.4 · Spring AI · pgvector · Redis Lua · Virtual Threads · React/TS</sub><br />
       <sub><a href="https://vexor-ui.vercel.app/">Live UI</a> · <a href="https://vexor-ai-production.up.railway.app/">API</a> · <a href="https://github.com/shashankshashank4023-cmyk/vexor-ai">Source</a> · <a href="https://github.com/shashankshashank4023-cmyk/vexor-ai/actions">CI ✓</a></sub>
@@ -125,7 +125,7 @@ flowchart LR
     <img alt="Vexor AI 4-zone system architecture blueprint" src="./assets/architecture-dark.svg" width="100%" />
   </picture>
   <br /><br />
-  <img alt="Vexor AI deployed dark-mode sign-in screen with RBAC evaluation accounts" src="./assets/vexor-signin.png" width="100%" />
+  <img alt="Vexor AI deployed dark-mode sign-in screen with RBAC evaluation accounts" src="./assets/vexor-signin.jpg" width="100%" />
 </details>
 
 <details>
